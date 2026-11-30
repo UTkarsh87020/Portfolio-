@@ -55,22 +55,22 @@ const AboutMe = () => {
         <section className="pb-section" id="about-me">
             <div className="container" ref={container}>
                 <h2 className="text-4xl md:text-6xl font-thin mb-20 slide-up-and-fade">
-                    I focus on turning real user needs into clean, responsive, and intuitive interfaces, balancing usability, performance, and modern frontend practices
+                    I build interfaces that make everyday tasks easier.
                 </h2>
 
                 <div className="grid md:grid-cols-12 mt-9">
                     <div className="md:col-span-5">
                         <p className="text-5xl slide-up-and-fade">
-                            Hi, Utkarsh Rai
+                            About me
                         </p>
                     </div>
                     <div className="md:col-span-7">
                         <div className="text-lg text-muted-foreground max-w-[450px]">
                             <p className="slide-up-and-fade">
-                                I&apos;m A Computer Science undergraduate focused on frontend development, RESTful APIs, and database engineering.
+                                I&apos;m a Computer Science graduate from Galgotias University. I work with React, JavaScript, and CSS to build layouts that adapt to phones and laptops.
                             </p>
                             <p className="mt-3 slide-up-and-fade">
-                                I enjoy turning ideas into responsive interfaces, reliable backend services, and practical data-driven solutions while continuously learning and refining my skills.
+                                For MoodTunes, I built a player that stays available as listeners browse. For Bharat Express, I designed tracking screens that bring route and vehicle details together.
                             </p>
                         </div>
                     </div>
