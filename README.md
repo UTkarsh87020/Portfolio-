@@ -1,92 +1,16 @@
-# 🚀 Utkarsh Rai — Portfolio Website
+# Utkarsh Rai | Frontend Developer
 
-Welcome to my personal portfolio repository! This modern, responsive web application showcases my background, technical stack, featured projects, certifications, and software engineering experience.
+I’m a Computer Science graduate looking for a frontend developer role. I build responsive interfaces with React and JavaScript. In MoodTunes, I built a player that lets listeners rearrange their queue while a preview plays. This portfolio uses Next.js, React, TypeScript, and Tailwind CSS.
 
-[![Live Demo](https://img.shields.io/badge/Live_Site-utkarshraiengg.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://utkarshraiengg.netlify.app/)
-![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![GSAP](https://img.shields.io/badge/GSAP-Animation-green?style=for-the-badge&logo=greensock)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+[Explore my live portfolio](https://utkarshraiengg.netlify.app/) · [View my résumé (PDF)](./public/Utkarsh_Rai_Resume.pdf) · [Email me about a frontend role](mailto:utk87020@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/utkarsh1999rai)
 
-> 🌐 **Live Website**: [https://utkarshraiengg.netlify.app/](https://utkarshraiengg.netlify.app/)
+## Selected projects
 
----
-
-## 👨‍💻 About Me
-
-Hi, I'm **Utkarsh Rai** — A Computer Science undergraduate who enjoys building responsive, user-focused web applications and solving real-world problems through modern full-stack technologies. I specialize in frontend engineering, responsive design systems, RESTful backend services, and database optimization.
-
-- 🌐 **Live Portfolio**: [https://utkarshraiengg.netlify.app/](https://utkarshraiengg.netlify.app/)
-- 💼 **LinkedIn**: [linkedin.com/in/utkarsh1999rai](https://www.linkedin.com/in/utkarsh1999rai)
-- 🐙 **GitHub**: [github.com/UTkarsh87020](https://github.com/UTkarsh87020)
-- 📧 **Email**: [utk87020@gmail.com](mailto:utk87020@gmail.com)
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend & UI
-- **Frameworks & Languages**: JavaScript (ES6+), TypeScript, React 19, Next.js 15 (App Router), HTML5, CSS3
-- **Styling**: Tailwind CSS, PostCSS, CSS Modules
-- **Animations & Interactivity**: GSAP (GreenSock), Lenis (Smooth Scroll), Lucide Icons
-
-### Backend & Database
-- **Backend**: Node.js, Express.js, REST APIs
-- **Databases**: MySQL, Relational Database Design, Query Optimization
-
-### Developer Tools & Analytics
-- Git, GitHub, AWS, Microsoft Excel, Power BI
-
----
-
-## ⭐ Featured Projects
-
-### 1. **Bharat Express (भारत एक्सप्रेस)**
-> Smart logistics control room and multi-city spatial telemetry hub with ESRI dark canvas cartography, AI-driven routing, and real-time fleet operations.
-
-<p align="center">
-  <img src="./public/projects/thumbnail/bharat-express.png" alt="Bharat Express Control Room Preview" width="100%" />
-</p>
-
-- **Live Demo**: [bharat-express.onrender.com](https://bharat-express.onrender.com/)
-- **Repository**: [UTkarsh87020/Bharat_Express](https://github.com/UTkarsh87020/Bharat_Express)
-- **Tech Stack**: Node.js, Express.js, Leaflet.js, ESRI Dark Canvas, JavaScript (ES6+), HTML5/CSS3, REST APIs
-- **Key Highlights**:
-  - **Autonomous Multi-City Control Room**: Aerospace-grade telemetry dashboard with watermark-free ESRI Dark Canvas cartography across Delhi NCR, Mumbai, and Bengaluru hubs.
-  - **Hybrid AI Routing Engine**: Multi-objective heuristics (Nearest-Neighbor, EDF Time-Window, and Monsoon Hazard K-Means clustering) reducing delivery latency and fuel cost by up to 24.8%.
-  - **Customer Safe-Route Locks**: Waypoint constraint locks preventing couriers of high-value cargo from taking unlit alleys or hazardous shortcuts.
-  - **Hardware Telemetry Gauges**: Custom HTML5 Canvas radial speedometers, EV battery State-of-Charge (SoC) monitors, and neon throughput sparklines.
-  - **1-Click Emergency Police SOS**: Direct integration with Delhi Police (112) / PCR dispatch vector (`PCR-07`) and audible distress siren beacon.
-  - **Responsive Dispatch Ergonomics**: Zero-cutoff layout tuned for standard laptop resolutions (1366×768) and mobile-first slide-up telemetry sheets with 56px bottom navigation.
-
-### 2. **MoodTunes — Mood-Based Music Streaming Web App**
-> Full-stack music streaming platform that analyzes user mood and sentiment from plain text using a localized NLP scoring engine to deliver dynamically matched soundtracks and real-time audio previews.
-
-<p align="center">
-  <img src="./public/projects/thumbnail/moodtunes.png" alt="MoodTunes Preview" width="100%" />
-</p>
-
-- **Live Demo**: [moodtunes-lipx.onrender.com](https://moodtunes-lipx.onrender.com/)
-- **Repository**: [UTkarsh87020/MoodTunes](https://github.com/UTkarsh87020/MoodTunes)
-- **Tech Stack**: React 18, Vite, Node.js, Express.js, React Context API, iTunes Search API, CSS Custom Properties
-- **Key Highlights**:
-  - **Sentiment & Mood Engine**: Real-time keyword scoring and sentiment mapping across English, Hindi, and Spanish to curate genre-specific music tracks.
-  - **Interactive Audio Player**: Persistent mini-player with drag-and-drop queue reordering, click-to-seek progress bar, volume controls, and audio wave visualizer.
-  - **Multi-Theme UI System**: 3 custom-crafted glassmorphism themes (*Antigravity Dark*, *Cloud Nine*, and *Neon Dreams*) with responsive layouts scaling from mobile to a 3-column desktop view.
-
-### 3. **Interactive GitHub Profile & Heatmap**
-> Automated, interactive GitHub profile featuring an animated jet contribution heatmap and a retro terminal ASCII dashboard.
-- **Repository**: [UTkarsh87020/UTkarsh87020](https://github.com/UTkarsh87020/UTkarsh87020)
-- **Tech Stack**: Node.js, SVG Animations, GitHub Actions, JavaScript, CSS Keyframes
-- **Key Highlights**:
-  - **Animated Jet Heatmap**: Space-jet animation navigating and illuminating live GitHub contribution cells.
-  - **Retro Terminal UI**: Cyber-style ASCII portrait and live developer stats with dark/light mode.
-  - **Automated CI/CD**: GitHub Actions workflow that automatically updates the heatmap SVG every few hours.
-  - **Pure Vector Scripts**: Lightweight SVG engine built with JavaScript (`generate.mjs`) and CSS keyframe animations.
-
----
+| Project | What I built | Try it |
+| --- | --- | --- |
+| **MoodTunes** | A responsive React music player. Listeners describe their mood, preview matching tracks, and drag songs into the order they want. I used React Context to share player state across components. | [Try the music player](https://moodtunes-lipx.onrender.com/) · [View source](https://github.com/UTkarsh87020/MoodTunes) |
+| **Bharat Express** | A JavaScript dispatch dashboard. I built a Leaflet map and responsive tracking panels so users can inspect delivery routes and vehicle status on a phone or laptop. | [Explore the dispatch map](https://bharat-express.onrender.com/) · [View source](https://github.com/UTkarsh87020/Bharat_Express) |
+| **GitHub contribution heatmap** | An animated SVG that shows my contribution history. A GitHub Actions workflow refreshes the graphic automatically. | [See the heatmap](https://github.com/UTkarsh87020) · [View source](https://github.com/UTkarsh87020/UTkarsh87020) |
 
 ## 💼 Work Experience
 
