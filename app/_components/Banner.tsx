@@ -52,7 +52,7 @@ const Banner = () => {
                         <span className="font-medium text-foreground">
                             Utkarsh Rai
                         </span>
-                        . I build responsive interfaces with React and JavaScript, from a music player with a draggable queue to a dispatch map for tracking deliveries.
+                        . A Computer Science undergraduate who enjoys building responsive, user-focused web applications and solving real-world problems through modern full-stack technologies.
                     </p>
 
                     <div className="flex flex-wrap items-center gap-4 mt-8 slide-up-and-fade">
@@ -61,7 +61,7 @@ const Banner = () => {
                             onClick={() => setIsContactOpen(true)}
                             className="px-8 py-3.5 rounded-full bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-all inline-flex items-center gap-2 cursor-pointer shadow-lg shadow-primary/20 hover:scale-[1.02]"
                         >
-                            Contact me
+                            Let&apos;s Talk
                         </button>
                         <a
                             href={GENERAL_INFO.resume || '/Utkarsh_Rai_Resume.pdf'}
@@ -70,14 +70,14 @@ const Banner = () => {
                             className="px-7 py-3.5 rounded-full border border-neutral-700 bg-neutral-900/80 hover:bg-neutral-800 text-white font-medium transition-all inline-flex items-center gap-2 group backdrop-blur-sm hover:scale-[1.02]"
                         >
                             <FileText size={18} className="text-primary group-hover:scale-110 transition-transform" />
-                            View résumé
+                            Resume
                         </a>
                     </div>
 
                     <div className="flex items-center gap-2 mt-4 slide-up-and-fade">
                         <span className="size-3 rounded-full bg-primary animate-pulse"></span>
                         <span className="text-sm text-muted-foreground">
-                            Open to full-time frontend roles
+                            Available for full-time opportunities
                         </span>
                     </div>
                 </div>
@@ -86,26 +86,26 @@ const Banner = () => {
                     <div className="flex flex-col gap-6 sm:gap-7">
                         <div>
                             <h3 className="text-4xl sm:text-5xl font-anton tracking-wide text-white leading-none">
-                                2
+                                2+
                             </h3>
                             <p className="text-xs uppercase tracking-widest text-neutral-400 mt-1">
-                                Internships
+                                Years Experience
                             </p>
                         </div>
                         <div>
                             <h3 className="text-4xl sm:text-5xl font-anton tracking-wide text-white leading-none">
-                                3
+                                10+
                             </h3>
                             <p className="text-xs uppercase tracking-widest text-neutral-400 mt-1">
-                                Featured projects
+                                Completed Projects
                             </p>
                         </div>
                         <div>
                             <h3 className="text-4xl sm:text-5xl font-anton tracking-wide text-white leading-none">
-                                React
+                                300+
                             </h3>
                             <p className="text-xs uppercase tracking-widest text-neutral-400 mt-1">
-                                Primary framework
+                                Git Commits
                             </p>
                         </div>
                     </div>
