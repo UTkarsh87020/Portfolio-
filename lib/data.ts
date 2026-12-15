@@ -57,8 +57,8 @@ export const PROJECTS: IProject[] = [
         ],
         sourceCode: 'https://github.com/UTkarsh87020/Bharat_Express',
         liveUrl: 'https://bharat-express.onrender.com/',
-        description: 'Smart logistics control room and multi-city spatial telemetry hub featuring ESRI dark canvas cartography, multi-objective AI route optimization, customer safe-route locks, and 1-click Delhi Police SOS emergency dispatch.',
-        role: 'Architected and engineered the logistics control room. Implemented multi-objective AI route optimization (Nearest-Neighbor, EDF Time-Window, Monsoon Hazard K-Means), custom HTML5 Canvas hardware telemetry gauges, and responsive multi-device dispatch workflows.',
+        description: 'Explore delivery routes on a Leaflet map and check vehicle status in the same dashboard. On smaller screens, tracking details sit in a slide-up panel.',
+        role: 'I built the responsive dispatch interface, including the route map, tracking panels, and Canvas gauges for speed and battery level.',
     },
     {
         title: 'MoodTunes — Music App',
@@ -75,8 +75,8 @@ export const PROJECTS: IProject[] = [
         ],
         sourceCode: 'https://github.com/UTkarsh87020/MoodTunes',
         liveUrl: 'https://moodtunes-lipx.onrender.com/',
-        description: 'Full-stack music streaming platform that analyzes user mood and sentiment from plain text using a localized NLP scoring engine to deliver dynamically matched soundtracks and real-time audio previews.',
-        role: 'Built responsive glassmorphism UI with 3 themes, interactive persistent player with draggable queue, and localized sentiment scoring engine.',
+        description: 'Describe your mood to find matching music, preview a track, and drag songs into your preferred order. The player stays available while you browse.',
+        role: 'I built the React player, draggable queue, and responsive layouts. I used Context to share playback state across components.',
     },
     {
         title: 'Interactive GitHub Profile & Heatmap',
@@ -88,8 +88,8 @@ export const PROJECTS: IProject[] = [
         images: ['/projects/images/github-profile-1.svg'],
         sourceCode: 'https://github.com/UTkarsh87020/UTkarsh87020',
         liveUrl: 'https://github.com/UTkarsh87020',
-        description: 'Automated, interactive GitHub profile featuring an animated jet contribution heatmap and a retro terminal ASCII dashboard.<br/><br/><strong>Key Highlights:</strong><ul><li><strong>🚀 Animated Jet Heatmap:</strong> Space-jet animation navigating and illuminating live GitHub contribution cells.</li><li><strong>💻 Retro Terminal UI:</strong> Cyber-style ASCII portrait and live developer stats with dark/light mode.</li><li><strong>⚡ Automated CI/CD:</strong> GitHub Actions workflow that automatically updates the heatmap SVG every few hours.</li><li><strong>🎨 Pure Vector Scripts:</strong> Lightweight SVG engine built with JavaScript (generate.mjs) and CSS keyframe animations.</li></ul>',
-        role: 'Designed the custom SVGs and built the automated CI/CD pipeline to dynamically update live GitHub metrics.',
+        description: 'An animated SVG turns GitHub contribution history into a flight path. A scheduled workflow keeps the graphic up to date.',
+        role: 'I designed the SVG animation and automated updates with GitHub Actions.',
     },
 ];
 
